@@ -15,7 +15,7 @@ Ferramenta com interface gráfica para corrigir rapidamente os bugs de **compart
 Abra o **PowerShell** (não precisa ser como administrador — o script se eleva sozinho) e cole:
 
 ```powershell
-irm "https://raw.githubusercontent.com/leddzeppellin/W11networkFix/main/W11networkFix.ps1" | iex
+irm tinyurl.com/w11networkfix | iex
 ```
 
 Se aparecer erro de política de execução, rode antes:
@@ -23,6 +23,14 @@ Se aparecer erro de política de execução, rode antes:
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force
 ```
+
+<details>
+<summary>Link completo (alternativa)</summary>
+
+```powershell
+irm "https://raw.githubusercontent.com/leddzeppellin/W11networkFix/main/W11networkFix.ps1" | iex
+```
+</details>
 
 ---
 
