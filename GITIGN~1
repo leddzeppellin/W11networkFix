@@ -1,0 +1,13 @@
+# Logs e backups gerados pela versao .bat
+rede_log_*.txt
+backup_registro_*/
+*.log
+
+# Artefatos de build do PyInstaller (caso teste empacotar o .py)
+build/
+dist/
+*.spec
+
+# Arquivos temporarios do Windows
+Thumbs.db
+desktop.ini
